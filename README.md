@@ -1,3 +1,8 @@
+> **This repository has moved** to the [ports.m2](https://github.com/jlcampana/ports.m2) monorepo:
+> the game is now in [`games/doa`](https://github.com/jlcampana/ports.m2/tree/main/games/doa),
+> with its history, and its new releases are tagged `doa-v*` there. This repository is archived;
+> its releases stay available below.
+
 # Dead or Alive Recomp
 
 **Dead or Alive** (Tecmo, 1996, on SEGA's Model 2B CRX) as a native game for Linux and the Steam
